@@ -1,4 +1,6 @@
 # ANÁLISE EXPLORATÓRIA DE GERAÇÃO DE ENERGIA SOLAR FOTOVOLTAICA
+> ## Equipe Eons ⌨️
+> Maria Eduarda de Sousa do Nascimento, Ruan Henrique Pinto Coelho e Tiago Cardoso Ferreira.
 
 Este projeto foi desenvolvido como parte do Programa Trilhas - Trilha de Ciência de Dados. com o objetivo de investigar o comportamento da geração de energia solar fotovoltaica durante um mês, foi utilizado a linguagem de programação Python e técnicas de análise exploratória de dados (EAD).
 
